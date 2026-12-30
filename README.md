@@ -91,4 +91,4 @@ All 10 tests passed in local testing. Automated accessibility tests are not a su
 
 ## Author
 
-Coded by [Yehuda Hason](https://www.frontendmentor.io/profile/yehudahason).
+Coded by [Yehuda Hason](https://github.com/yehudahason).
